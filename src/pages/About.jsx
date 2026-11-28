@@ -3,15 +3,15 @@ import TeamCard from '../components/TeamCard.jsx';
 
 // Row 1 (3 members — Shreya Khotele in the middle)
 const row1 = [
-  { name: 'Aastha Shrivastava', image: '/pics/Aastha Shrivastava.png' },
-  { name: 'Shreya Khotele', image: '/pics/Shreya Khotele.png' },
-  { name: 'Khushi Gupta', image: '/pics/Khushi Gupta.png' },
+  { name: 'Member 1', image: '/pics/abc.png' },
+  { name: 'Member 2', image: '/pics/abc.png' },
+  { name: 'Member 3', image: '/pics/abc.png' },
 ];
 
 // Row 2 (2 members — staggered cleanly in between Row 1)
 const row2 = [
-  { name: 'Aastha Chauhan', image: '/pics/Aastha Chauhan.png' },
-  { name: 'Sanjana Parihar', image: '/pics/Sanjana Parihar.png' },
+  { name: 'Member 4', image: '/pics/abc.png' },
+  { name: 'Member 5', image: '/pics/abc.png' },
 ];
 
 const missions = [
